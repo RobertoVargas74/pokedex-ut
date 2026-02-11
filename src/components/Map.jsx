@@ -54,7 +54,7 @@ function Map() {
             .addTo(mapRef.current)
 
         const popup = new mapboxgl.Popup({ offset: 25})
-            .setHTML('<div style="color:black"><b>Hola, Soy Juan</b></div>')
+            .setHTML('<div style="color:black"><b>Roberto</b></div>')
 
         const markerConPopup = new mapboxgl.Marker({ color: '#eeff00' })
             .setLngLat([-86.8476, 21.0483])
